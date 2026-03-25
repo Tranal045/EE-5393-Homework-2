@@ -1,0 +1,23 @@
+X 20 N
+Y 0 N
+
+B1 80 N
+B2 3 N
+
+B1a 0 N
+B1b 0 N
+B1c 0 N
+B2a 0 N
+B2b 0 N
+
+A 0 N
+A1 0 N
+A2 0 N
+
+F1 1 N
+F2 0 N
+F3 0 N
+F4 0 N
+F5 0 N
+
+E 0 GE 1
